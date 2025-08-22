@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project Revou</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss"> </style>
+    
+   
+</head>
+<body>
+    
+    
+ <div class="container">
+        <header>
+            <h1>Todo List</h1>
+        </header>
+        
+        <main>
+            <form id="todoForm" class="todo-form">
+                <div class="input-group">
+                    <input type="text" id="todoInput" placeholder="Add a todo..." required>
+                    <input type="date" id="dateInput" required>
+                    <button type="submit" class="add-btn">+</button>
+                </div>
+            </form>
+
+            <div class="filter-section">
+                <h3>Filter</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </div>
+
+            <div class="todo-section">
+                <div class="todo-header">
+                    <span>Task</span>
+                    <span>Due Date</span>
+                    <span>Status</span>
+                    <span>Actions</span>
+                </div>
+                <div id="todoList" class="todo-list">
+                    <div class="no-tasks">No tasks found</div>
+                </div>
+            </div>
+        </main>
+    <footer>
+    <p class="text-center text-gray-600">© 2025 Mini Project Revou</p>
+    <p class="text-center text-gray-600">Created by Achmad Suzafi</p>
+    </footer>
+    </div>
+
+
+
+
+     <script src="js/script.js"></script>
+</body>
+</html>
